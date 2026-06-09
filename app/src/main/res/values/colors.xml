@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- System Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- New Purple Color Palette -->
+    <color name="primary">#673AB7</color>
+    <color name="primary_light">#9575CD</color>
+    <color name="primary_lighter">#D1C4E9</color>
+    <color name="primary_dark">#512DA8</color>
+    <color name="primary_darker">#311B92</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent">#7C4DFF</color>
+    <color name="accent_light">#B388FF</color>
+    <color name="accent_dark">#651FFF</color>
+    
+    <!-- Background Colors -->
+    <color name="background_light">#F3E5F5</color>
+    <color name="background_soft">#EDE7F6</color>
+    <color name="background">#FFFFFF</color>
+    <color name="background_solid">#F3E5F5</color>
+    <!-- Aliases for layouts -->
+    <color name="background_primary">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#311B92</color>
+    <color name="text_secondary">#512DA8</color>
+    <color name="text_tertiary">#673AB7</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="dark_gray">#696969</color>
+    <color name="light_gray">#F0F0F0</color>
+
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FFC107</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+
+    <!-- Water/Hydration Colors -->
+    <color name="water_primary">#2196F3</color>
+    <color name="water_secondary">#64B5F6</color>
+    <color name="water_light">#BBDEFB</color>
+    <color name="water_dark">#1976D2</color>
+
+    <!-- Mood Colors -->
+    <color name="mood_energetic">#FFEB3B</color>
+    <color name="mood_happy">#7C4DFF</color>
+    <color name="mood_calm">#9575CD</color>
+    <color name="mood_focused">#512DA8</color>
+    <color name="mood_tired">#795548</color>
+
+    <!-- Chart Colors -->
+    <color name="chart_primary">#673AB7</color>
+    <color name="chart_secondary">#9575CD</color>
+    <color name="chart_tertiary">#7C4DFF</color>
+    <color name="chart_quaternary">#512DA8</color>
+
+    <!-- UI Components -->
+    <color name="gold">#FFD700</color>
+    <color name="gold_light">#FFF4CC</color>
+    <color name="bg_primary">#FFFFFF</color>
+    <color name="bg_secondary">#F3E5F5</color>
+    <color name="primary_soft">#EDE7F6</color>
+    <color name="primary_surface">#F3E5F5</color>
+    <color name="primary_transparent">#1A673AB7</color>
+
+    <!-- Overlay Colors -->
+    <color name="overlay_light">#1A673AB7</color>
+    <color name="overlay_medium">#52311B92</color>
+    <color name="overlay_dark">#99311B92</color>
+
+    <!-- Previously removed/aliased colors that are still referenced -->
+    <color name="green_success">#4CAF50</color>
+    <color name="purple">#9C27B0</color>
+    <color name="blue">#2196F3</color>
+    <color name="blue_water">#FFEB3B</color>
+    <color name="red_error">#F44336</color>
+    <color name="mint_green">#673AB7</color>
+    <color name="light_mint_green">#9575CD</color>
+    <color name="coral">#673AB7</color>
+    <color name="orange">#FF9800</color>
+    <color name="orange_light">#FFE0B2</color>
+    <color name="success_light">#C8E6C9</color>
+    <color name="success_medium">#E8F5E9</color>
+    <color name="success_dark">#388E3C</color>
+    <color name="warm_accent">#FF8A65</color>
+    <color name="warm_accent_light">#FFCCBC</color>
+    <color name="cool_accent">#90CAF9</color>
+    <color name="cool_accent_dark">#42A5F5</color>
+    <color name="premium_gradient_start">#512DA8</color>
+    <color name="premium_gradient_end">#7C4DFF</color>
+    <color name="water_gradient_start">#2196F3</color>
+    <color name="water_gradient_end">#64B5F6</color>
+    <color name="flame_yellow">#FFCA28</color>
+    <color name="flame_orange">#FF9800</color>
+    <color name="flame_red">#F44336</color>
+    <color name="habit_header_gradient_start">#512DA8</color>
+    <color name="habit_header_gradient_end">#7C4DFF</color>
+    <color name="complement_blue">#2196F3</color>
+    <color name="complement_blue_light">#64B5F6</color>
+    <color name="complement_pink_dark">#512DA8</color>
+    <color name="complement_pink_light">#D1C4E9</color>
+</resources>
